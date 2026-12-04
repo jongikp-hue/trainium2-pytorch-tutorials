@@ -53,3 +53,9 @@ These are listed in `.gitignore`:
 ## Acknowledgments
 
 This work was supported by the [AWS Build on Trainium](https://aws.amazon.com/ai/machine-learning/trainium/research/) program.
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE).
+The datasets the notebooks download keep their own terms: CIFAR-10 is from the University of Toronto,
+and TinyStories ([roneneldan/TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories)) has its own license on Hugging Face.
