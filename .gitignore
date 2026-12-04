@@ -1,0 +1,12 @@
+# Datasets (downloaded by the notebooks)
+data/
+
+# Checkpoints and logs written by the notebooks
+results/
+
+# Training scripts written by the DDP notebooks with %%writefile
+resnet/train_ddp.py
+llm/train_gpt2_ddp.py
+
+.ipynb_checkpoints/
+__pycache__/
